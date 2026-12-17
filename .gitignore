@@ -1,0 +1,27 @@
+# Bake 결과·게임 데이터는 절대 올리지 않는다
+.bake/
+dump/
+raw/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+global-metadata.dat
+GameAssembly.dll
+*.pak
+*.utoc
+*.ucas
+*.usmap
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+TestResults/
+
+# OS
+Thumbs.db
+.DS_Store
